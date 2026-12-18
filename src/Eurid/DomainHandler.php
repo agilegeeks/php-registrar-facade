@@ -529,9 +529,9 @@ implements DomainHandlerInterface
                 $phone = $contact_registrant->phone,
                 $fax = $contact_registrant->fax,
                 $email = $contact_registrant->email,
-                $contact_type = 'registrant',
-                $natural_person = $natural_person,
-                $country_of_residence
+                $natural_person,
+                $country_of_residence,
+                'registrant'
             );
             $this->client->domainTransferRequest(
                 $domain = $apex_domain,
